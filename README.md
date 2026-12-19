@@ -1,3 +1,5 @@
+<img width="1000" height="850" alt="packed-preview" src="https://github.com/user-attachments/assets/fbedff46-cbbf-4e2e-ab02-0a50aaf4564b" />
+
 # 農夫有聲 WhatsApp 貼圖
 
 共 20 款有聲動態貼圖，保留原片對白及字幕。
